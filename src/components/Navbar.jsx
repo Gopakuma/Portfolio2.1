@@ -1,4 +1,4 @@
-import resume from "../data/Gopakumar_G_Resume_Updated.pdf";
+import resume from "../data/Gopakumar_G_Resume_new.pdf";
 
 export default function Navbar() {
   const links = ["About", "Experience", "Work", "Contact"];
