@@ -2,8 +2,6 @@ export default function About() {
     return (
         <section id="about" className="max-w-5xl mx-auto mt-16">
             <h1 className="text-3xl font-bold mb-4">Hi, I'm Gopakumar G</h1>
-            <p className="text-1xl text-accent font-bold mb-4">Backend Developer</p>
-            <p className="text-1xl text-accent font-bold mb-4">Java | Node.js | Python</p>
             <p className="text-1xl text-accent font-bold mb-4">Date of Birth: February 2000</p>
             <h2 className="text-2xl font-bold mb-6">About Me</h2>
 
