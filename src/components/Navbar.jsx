@@ -10,9 +10,16 @@ export default function Navbar() {
       </div>
       <div className="flex items-center gap-3 text-sm">
         <a href={resume}
+          title="download my resume"
           download="Gopakumar_G.pdf"
           className="text-sm border border-card-border px-4 py-2 rounded-full hover:border-accent/50 transition">Resume</a>
-        <button className="bg-white text-black px-4 py-2 rounded-full">Let's Talk</button>
+        <button
+          type="button"
+          title="Send me an Email"
+          aria-label="Let's Talk"
+          className="bg-white text-black px-4 py-2 rounded-full hover:bg-accent/50 hover:text-white transition cursor-pointer"
+          onClick={() => window.location.href = 'mailto:gopakumarg893@gmail.com'}
+        >Let's Talk</button>
       </div>
     </nav>
   );
