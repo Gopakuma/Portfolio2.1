@@ -6,6 +6,7 @@ import Experience from "./components/Experience";
 import SelectedWork from "./components/SelectedWork";
 import CTA from "./components/CTA";
 import Footer from "./components/Footer";
+import About from "./components/About";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
       <Navbar />
       <Hero />
       <QuickLinks />
+      <About />
       <Experience />
       <SelectedWork />
       <CTA />
