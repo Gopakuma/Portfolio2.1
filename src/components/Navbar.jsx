@@ -10,7 +10,7 @@ export default function Navbar() {
       </div>
       <div className="flex items-center gap-3 text-sm">
         <a href={resume}
-          title="download my resume"
+          title="Download my resume"
           download="Gopakumar_G.pdf"
           className="text-sm border border-card-border px-4 py-2 rounded-full hover:border-accent/50 transition">Resume</a>
         <button
